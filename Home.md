@@ -1,1 +1,1 @@
-Welcome to the color-strategy-prototype wiki!
+[SRS](https://github.com/demourak/color-strategy-prototype/wiki/SRS)
