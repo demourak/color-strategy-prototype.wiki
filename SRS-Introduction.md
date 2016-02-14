@@ -1,1 +1,1 @@
-placeholder
+The purpose of this product is to develop an algorithm that assigns user-configurable colors to flight paths. The colors can be configured to represent origin or destination airports, altitude, etc.
